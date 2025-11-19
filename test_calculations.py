@@ -7,8 +7,7 @@ class TestCalculations(unittest.TestCase):
     """
     This class inherits from unittest.TestCase and contains
     our test methods.
-    """
-
+"""
     def test_add(self):
         """Test the add function."""
         result = calculations.add(10, 5)
@@ -46,4 +45,7 @@ class TestCalculations(unittest.TestCase):
 
 # This block allows the test script to be run directly
 if __name__ == '__main__':
-    unittest.main()
+    unittest.main() 
+
+
+    
