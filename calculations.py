@@ -1,4 +1,6 @@
-# calculations.py
+# calculations.py 
+
+"Dr. Talley:<Ikenna>"
 """A module for basic arithmetic calculations. An example of unit testing and automated testing"""
 def add(a, b):
     """Returns the sum of two numbers."""
@@ -7,6 +9,10 @@ def add(a, b):
 def subtract(a, b):
     """Returns the difference of two numbers."""
     return a - b
+
+def multiply(a,b):
+    """Returns the product of two numbers."""
+    return a * b
 
 def divide(a, b):
     """
